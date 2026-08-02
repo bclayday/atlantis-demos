@@ -1,0 +1,16 @@
+{
+  "name": "atlantis-demos",
+  "private": true,
+  "packageManager": "npm@10.9.4",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "dev:conservative": "npm run dev -w conservative-plumbing",
+    "dev:kelbys": "npm run dev -w kelbys-mobile-servicing",
+    "dev:general": "npm run dev -w general-plumbing-sandy-springs",
+    "dev:express": "npm run dev -w express-plumber-decatur",
+    "dev:decatur-auto": "npm run dev -w decatur-pro-auto-repair"
+  },
+  "devDependencies": { "turbo": "^2.5.5" }
+}

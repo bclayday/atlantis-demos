@@ -1,0 +1,1 @@
+import'./globals.css';import type{Metadata}from'next';export const metadata:Metadata={title:'Decatur Pro Auto Repair | Complete Auto Care',description:'Engine repair, brakes, transmission, and diagnostics in Decatur, GA.'};export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}

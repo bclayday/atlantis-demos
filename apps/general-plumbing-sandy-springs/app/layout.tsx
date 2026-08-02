@@ -1,0 +1,1 @@
+import'./globals.css';import type{Metadata}from'next';export const metadata:Metadata={title:'General Plumbing Sandy Springs Solution',description:'Leak repair, water heaters, drain cleaning, and emergency plumbing in Sandy Springs.'};export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}

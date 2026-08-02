@@ -1,0 +1,1 @@
+import './globals.css'; import type{Metadata}from'next'; export const metadata:Metadata={title:"Kelby's Mobile Servicing | Atlanta Mobile Mechanic",description:'On-site auto repair, diagnostics, and maintenance in Atlanta. We come to you.'}; export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}

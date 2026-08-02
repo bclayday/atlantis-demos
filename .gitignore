@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# Next.js / Turbo
+.next/
+.turbo/
+out/
+
+# env
+.env
+.env.local
+.env.*
+!.env*.example
+
+# build output
+dist/
+build/
+
+# platform
+.DS_Store
+
+# logs
+*.log
+
+# deployment
+.vercel/
+.expo/
+
+# package managers
+package-lock.json
+
+# misc
+*.tsbuildinfo
